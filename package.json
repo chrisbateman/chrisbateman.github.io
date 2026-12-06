@@ -1,0 +1,31 @@
+{
+    "name": "site",
+    "version": "0.0.0",
+    "description": "",
+    "license": "UNLICENSED",
+    "author": "chrisbateman",
+    "type": "module",
+    "main": "index.js",
+    "scripts": {
+        "format": "prettier --write \"**/*.{js,jsx,css,json}\"",
+        "format:check": "prettier --check \"**/*.{js,jsx,css,json}\"",
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "prepare": "husky"
+    },
+    "lint-staged": {
+        "**/*.{js,jsx,css,json}": "prettier --write"
+    },
+    "dependencies": {
+        "@11ty/eleventy": "^3.1.8",
+        "@11ty/eleventy-navigation": "^1.0.5",
+        "@11ty/eleventy-plugin-rss": "^3.1.0",
+        "react": "^19.3.1",
+        "react-dom": "^19.3.1",
+        "tsx": "^4.23.15"
+    },
+    "devDependencies": {
+        "husky": "^9.1.7",
+        "lint-staged": "^17.7.0",
+        "prettier": "^3.10.2"
+    }
+}

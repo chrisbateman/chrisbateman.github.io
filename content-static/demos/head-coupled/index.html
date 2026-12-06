@@ -1,0 +1,43 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8" />
+	<title>Head-Coupled 3D Transforms | Chris Bateman</title>
+	<link rel="stylesheet" href="HeadCoupled.css" />
+</head>
+<body>
+	<div id="Container" class="container" style="-webkit-perspective-origin:50% 50%;">
+		<div class="room">
+			<div class="top"></div>
+			<div class="left"></div>
+			<div class="right"></div>
+			<div class="bottom"></div>
+			<div class="back stripes"></div>
+		</div>
+		<div class="box">
+			<div class="top"></div>
+			<div class="left"></div>
+			<div class="right"></div>
+			<div class="bottom"></div>
+		</div>
+	</div>
+	
+	<canvas id="camThumb" class="cam-thumb" width="160" height="120"></canvas>
+	<p id="Message" class="message" style="display:none;"></p>
+	
+	<a class="blog-link" href="http://cbateman.com/blog/head-coupled-3d-transforms">Back to Blog Post</a>
+    <a class="ce-badge" href="http://www.chromeexperiments.com/detail/head-coupled-3d-transforms/"><img src="badge-black_black.png" alt="See my Experiment on ChromeExperiments.com" /></a>
+	
+    <script src="ccv.js"></script>
+    <script src="face.js"></script>
+    <script src="HeadCoupled.js"></script>
+    
+    <script async src="https://www.googletagmanager.com/gtm.js?id=G-VWF412VP9D"></script>
+	<script>
+	window.dataLayer = window.dataLayer || [];
+	function gtag(){dataLayer.push(arguments);}
+	gtag('js', new Date());
+	</script>
+</body>
+</html>
+

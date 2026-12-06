@@ -1,0 +1,444 @@
+/* http://meyerweb.com/eric/tools/css/reset/ 
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+	line-height: 1;
+}
+ol, ul {
+	list-style: none;
+}
+
+
+
+/* For modern browsers */
+.cf:before,
+.cf:after {
+    content:"";
+    display:table;
+}
+
+.cf:after {
+    clear:both;
+}
+
+/* For IE 6/7 (trigger hasLayout) */
+.cf {
+    zoom:1;
+}
+
+
+
+
+@font-face {
+    font-family: 'LeagueGothic';
+    src: url('League_Gothic-webfont.eot');
+    src: url('League_Gothic-webfont.eot?#iefix') format('embedded-opentype'),
+         url('League_Gothic-webfont.woff') format('woff'),
+         url('League_Gothic-webfont.ttf') format('truetype'),
+         url('League_Gothic-webfont.svg#LeagueGothicRegular') format('svg');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'ChunkFive';
+    src: url('Chunkfive-webfont.eot');
+    src: url('Chunkfive-webfont.eot?#iefix') format('embedded-opentype'),
+         url('Chunkfive-webfont.woff') format('woff'),
+         url('Chunkfive-webfont.ttf') format('truetype'),
+         url('Chunkfive-webfont.svg#ChunkFiveRegular') format('svg');
+    font-weight: bold;
+    font-style: normal;
+
+}
+
+@font-face {
+    font-family: 'Copse';
+    src: url('Copse-Regular-webfont.eot');
+    src: url('Copse-Regular-webfont.eot?#iefix') format('embedded-opentype'),
+         url('Copse-Regular-webfont.woff') format('woff'),
+         url('Copse-Regular-webfont.ttf') format('truetype'),
+         url('Copse-Regular-webfont.svg#CopseRegular') format('svg');
+    font-weight: normal;
+    font-style: normal;
+
+}
+
+
+
+body {
+	margin:0;
+	padding:100px 0 0;
+	font: 1em/1.5 Copse, Georgia, serif;
+	text-align:center;
+	-webkit-text-size-adjust:100%;
+	background:url(bg.jpg) repeat 0 0;
+	color:#DDD;
+}
+
+
+.container {
+	width:600px;
+	margin:0 auto;
+}
+
+
+hr {
+	border-width:1px 0 1px 0;
+	border-top-color:#333;
+	border-bottom-color:#777;
+	border-style:solid;
+	margin:0;
+}
+
+
+.first, .fourth, .fifth, .eighth, .tenth {
+	font-family:LeagueGothic, "Arial Narrow", sans-serif;
+}
+
+
+.first .two, .third, .sixth, .ninth {
+	font-family:ChunkFive, "Rockwell Bold", serif;
+	font-weight:bold;
+}
+
+.second, .fourth, .fifth, .seventh, .ninth {
+	text-shadow:1px 1px 1px #000;
+}
+
+.insetType {
+	color:#252525;
+	text-shadow:1px 1px 1px #666;
+}
+
+
+
+
+
+
+.first, .second, .third, .fourth, .fifth, .sixth, .seventh, .eighth, .ninth, hr {
+	margin-bottom:150px;
+}
+
+
+.first {
+	text-transform:uppercase;
+	white-space:nowrap; /* IE7 */
+}
+.first span {
+	display:block;
+	line-height:1.0;
+}
+.first .one {
+	font-size:116px;
+	line-height:1.1;
+}
+.first .two {
+	font-size:66px;
+	letter-spacing:2px;
+}
+.first .three {
+	font-size:149px;
+}
+
+
+
+.second {
+	font-size:20px;
+	text-align:justify;
+	hyphens:auto;
+	-webkit-hyphens:auto;
+	-moz-hyphens:auto;
+	-o-hyphens:auto;
+	-ms-hyphens:auto;
+}
+
+
+.third {
+	font-size:52px;
+	text-transform:uppercase;
+}
+
+
+.fourth {
+	font-size:49px;
+	text-transform:uppercase;
+	padding:16px 40px 12px;
+	border:3px solid #CCC;
+	display:inline-block;
+}
+
+
+.fifth {
+	padding:75px 0 50px;
+	font-size:35px;
+	background-color:#424242;
+	-webkit-box-shadow:0 0 20px #222 inset;
+	-moz-box-shadow:0 0 20px #222 inset;
+	box-shadow:0 0 20px #222 inset;
+}
+.fifth span {
+	display:block;
+	margin-bottom:35px;
+	line-height:1.2;
+}
+.fifth .one {
+	text-align:left;
+}
+.fifth .two {
+	text-align:right;
+	padding-left:30%;
+}
+.fifth .three {
+	text-align:justify;
+	word-spacing:-0.5px;
+}
+
+
+
+.sixth {
+	text-transform:uppercase;
+	margin-bottom:40px ;
+}
+.sixth span {
+	display:block;
+	line-height:1.05em;
+}
+.sixth .one {
+	font-size:50px;;
+}
+.sixth .two {
+	font-size:75px;
+}
+.sixth .three {
+	font-size:40px;
+}
+
+
+
+.seventh {
+	font-size:21px;
+	margin-bottom:50px;
+	position:relative;
+}
+.seventh small {
+	font-size:13px;
+	text-shadow:1px 1px 0 #000;
+}
+.seventh img {
+	position:absolute;
+	left:560px;
+	bottom:19px;
+}
+
+
+
+.eighth {
+	text-decoration:none;
+	display:block;
+	font-size:32px;
+	line-height:1.25em;
+	text-transform:uppercase;
+	margin-left:65px;
+	margin-right:65px;
+}
+.eighth:hover {
+	text-decoration:underline;
+}
+.eighth .two {
+	display:block;
+	font-size:48px;
+}
+
+
+
+
+.ninth {
+	font-size:23px;
+	text-align:left;
+	text-transform:uppercase;
+}
+
+.ninth .left, .ninth .right {
+	display:block;
+	float:left;
+}
+.ninth .left {
+	width:35%;
+	padding-right:30px;
+	border-right:1px solid #2D2D2D;
+	-webkit-box-shadow:1px 0 0 #666;
+	-moz-box-shadow:1px 0 0 #666;
+	box-shadow:1px 0 0 #666;
+}
+.ninth .left-top {
+	display:block;
+}
+.ninth .left .one, .ninth .left .two {
+	display:block;
+	float:left;
+}
+.ninth .left .one {
+	width:44px;
+	-webkit-transform:rotate(-90deg) translate(-13px, -12px);
+	-moz-transform:rotate(-90deg) translate(-13px, -12px);
+	-o-transform:rotate(-90deg) translate(-13px, -12px);
+	-ms-transform:rotate(-90deg) translate(-13px, -12px);
+	transform:rotate(-90deg) translate(-13px, -12px);
+}
+.ninth .left .two {
+	width:177px;
+	padding-left:13px;
+	margin-left:-24px;
+	line-height:1.25em;
+	white-space:nowrap;
+}
+.ninth .left .two-one {
+	display:block;
+	font-size:26px;
+}
+.ninth .left .two-two {
+	display:block;
+	font-size:25px;
+}
+.ninth .left-bottom {
+	font-size:28px;
+	white-space:nowrap;
+}
+
+.ninth .left img {
+	vertical-align:middle;
+	margin-top:10px;
+}
+
+
+.ninth .right {
+	width:329px;
+	padding-left:30px;
+}
+.ninth .right-top {
+	display:block;
+	background:url(p-value.png) no-repeat 132px center;
+	padding-bottom:6px;
+	border-bottom:1px solid #2D2D2D;
+	-webkit-box-shadow:0 1px 0 #666;
+	-moz-box-shadow:0 1px 0 #666;
+	box-shadow:0 1px 0 #666;
+}
+
+.ninth .right-left, .ninth .right-right {
+	display:block;
+	float:left;
+}
+.ninth .right-left {
+	width:118px;
+	line-height:1.4em;
+}
+.ninth .right-left .one {
+	font-size:30px;
+}
+.ninth .right-left .two {
+	font-size:34px;
+}
+.ninth .right-left .three {
+	font-size:38.5px;
+	white-space:nowrap;
+}
+
+.ninth .right-right {
+	width:164px;
+	padding-left:47px;
+	line-height:1.4em;
+	text-align:center;
+}
+.ninth .right-right .one {
+	font-size:32px;
+	white-space:nowrap;
+}
+.ninth .right-right .two {
+	font-size:34px;
+}
+.ninth .right-right .three {
+	font-size:38px;
+}
+
+
+.ninth .right .right-bottom {
+	display:block;
+	margin-top:6px;
+	font-size:24px;
+	white-space:nowrap;
+}
+
+
+.tenth {
+	text-transform:uppercase;
+	line-height:1;
+	text-shadow:1px 1px #222, 2px 2px #222, 3px 3px #222, 4px 4px #222, 5px 5px #222, 6px 6px #222, 7px 7px #222;
+	color:#F5F5F5;
+	margin-bottom:300px;
+}
+.tenth .one {
+	font-size:79px;
+	white-space:nowrap; /* IE7 */
+}
+.tenth .two {
+	font-size:110px;
+	text-shadow:1px 1px #222, 2px 2px #222, 3px 3px #222, 4px 4px #222, 5px 5px #222, 6px 6px #222, 7px 7px #222, 8px 8px #222, 9px 9px #222, 10px 10px #222, 11px 11px #222, 12px 12px #222;
+	white-space:nowrap; /* IE7 */
+}
+
+
+.chart {
+	display:block;
+	margin-bottom:100px;
+	
+}
+
+
+
+footer {
+	background-color:#333;
+	border-top:5px solid #2A2A2A;
+	text-align:right;
+	padding:6em 2em 2em;
+}
+footer time {
+    display:block;
+    color:#999;
+}
+footer a {
+	color:#DDD;
+	text-decoration:none;
+	font-size:22px;
+}
+footer a:hover {
+	text-decoration:underline;
+}

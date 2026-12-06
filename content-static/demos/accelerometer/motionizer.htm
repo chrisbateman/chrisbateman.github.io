@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<title>Accelerometer</title>
+
+</head>
+<body>
+	<div style="-webkit-perspective:1000;">
+		<img id="theImage" src="html5.png" style="display:block;margin:100px auto 0;"/>
+	</div>
+	<div style="-webkit-perspective:1000;">
+		<img id="theImage2" src="html5.png" style="display:block;margin:100px auto 0;"/>
+	</div>
+
+<script type="text/javascript" src="Motionizer.js"></script>
+<script type="text/javascript">
+
+Motionizer("theImage");
+Motionizer("theImage2", false);
+
+</script>
+</body>

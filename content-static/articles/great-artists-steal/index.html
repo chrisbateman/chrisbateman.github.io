@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<title>Great Artists Steal</title>
+	<meta name="keywords" content="T.S. Eliot, copying, stealing, artists, Pablo Picasso" />
+	<meta name="description" content="Picasso was reported to have said that good artists copy and great artists steal. But what does it mean?" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+	<link href='//fonts.googleapis.com/css?family=Goudy+Bookletter+1911|Quattrocento+Sans' rel='stylesheet' type='text/css'>
+	<link rel="stylesheet" href="styles.css" />
+	<!--[if lt IE 9]>
+	<script type="text/javascript" src="//html5shim.googlecode.com/svn/trunk/html5.js"></script>
+	<style type="text/css">
+	.main-quote {
+		filter: alpha(opacity=0);
+	}
+	.main-quote.active {
+		filter: alpha(opacity=100);
+	}
+	.choose-pane {
+		filter:progid:DXImageTransform.Microsoft.gradient(startColorstr=#4C000000, endColorstr=#4C000000);
+	}
+	</style>
+	<![endif]-->
+</head>
+<body>
+
+<div class="wrap">
+	<div class="main clearfix">
+
+		<div id="SelectPane" class="choose-pane active initial">
+			<blockquote class="intro">&ldquo;Good artists copy, great artists steal.&rdquo;<footer>&ndash; Pablo Picasso</footer></blockquote>
+			<div class="content">
+				<label for="SelectJob">Choose One</label>
+				<select id="SelectJob">
+				<option value=""></option>
+				<option value="artist">Artist</option>
+				<option value="actor">Actor</option>
+				<option value="architect">Architect</option>
+				<option value="author">Author</option>
+				<option value="chef">Chef</option>
+				<option value="composer">Composer</option>
+				<option value="dancer">Dancer</option>
+				<option value="designer">Designer</option>
+				<option value="filmmaker">Filmmaker</option>
+				<option value="musician">Musician</option>
+				<option value="painter">Painter</option>
+				<option value="photographer">Photographer</option>
+				<option value="poet">Poet</option>
+				<option value="sculptor">Sculptor</option>
+				</select>
+			</div>
+			<a id="PaneToggle" class="pane-toggle"></a>
+		</div>
+
+		<blockquote id="Quote" class="main-quote" cite="http://en.wikisource.org/wiki/The_Sacred_Wood/Philip_Massinger">
+			<p>One of the surest of tests is the way in which <span id="aWord1">a</span> <span id="QuoteWord1">poet</span> borrows. Immature <span id="QuoteWord2">poet</span>s imitate; mature <span id="QuoteWord3">poet</span>s steal; bad <span id="QuoteWord4">poet</span>s deface what they take, and good <span id="QuoteWord5">poet</span>s make it into something better, or at least something different. The good <span id="QuoteWord6">poet</span> welds his theft into a whole of feeling which is unique, utterly different from that from which it was torn; the bad <span id="QuoteWord7">poet</span> throws it into something which has no cohesion.</p>
+			<footer>
+				<span class="author">&ndash; T. S. Eliot</span>
+				<span class="note">(<a class="desc" href="http://en.wikisource.org/wiki/The_Sacred_Wood/Philip_Massinger">on poets</a>)</span>
+			</footer>
+		</blockquote>
+
+	</div>
+</div>
+
+<footer class="main-footer">
+	<time datetime="2012-01-04">Jan. 2012</time>
+	<a href="//cbateman.com">cbateman.com</a>
+</footer>
+
+<script src="//ajax.googleapis.com/ajax/libs/jquery/1.7.1/jquery.min.js"></script>
+<script>
+
+(function initWords(cfg) {
+	var wordElems = [];
+	var aWordElems = [];
+	var selectElem;
+	var pane;
+	var paneToggle;
+	var quote;
+	var firstChange = false;
+
+	for (var i=0; i<cfg.words.length; i++) {
+		var elem = document.getElementById(cfg.words[i]);
+		if (elem) wordElems.push(elem);
+	}
+	for (var i=0; i<cfg.aWords.length; i++) {
+		var elem = document.getElementById(cfg.aWords[i]);
+		if (elem) aWordElems.push(elem);
+	}
+
+	selectElem = document.getElementById(cfg.select);
+	pane = document.getElementById(cfg.pane);
+	paneToggle = document.getElementById(cfg.paneToggle);
+	quote = document.getElementById(cfg.quote);
+
+
+	$(selectElem).change(function(ev) {
+		updateWords(selectElem.value);
+		$(pane).removeClass('active').removeClass('initial');
+		$(quote).addClass('active');
+
+		$("#PaneToggle").width(); // yep, another ie bug
+
+		if (!firstChange) {
+			$(this).find("option:first-child").remove();
+			firstChange = true;
+			$(quote).hide().show(); // i seriously don't know how ie can be so very broken
+		}
+	});
+
+
+	setTimeout(function() { // bug in ie lt 9
+		selectElem.selectedIndex = 0;
+	},0);
+
+	$(paneToggle).click(function(ev) {
+		$(pane).toggleClass('active');
+	});
+
+
+	var updateWords = function(word) {
+		for (var i=0; i<wordElems.length; i++) {
+			wordElems[i].innerHTML = word;
+		}
+
+		var vowelStart = word.match(/^[aeiou]/) != null ? true : false;
+		for (var i=0; i<aWordElems.length; i++) {
+			if (vowelStart) {
+				aWordElems[i].innerHTML = 'an';
+			} else {
+				aWordElems[i].innerHTML = 'a';
+			}
+		}
+	};
+
+})({
+	words: ['QuoteWord1', 'QuoteWord2', 'QuoteWord3', 'QuoteWord4', 'QuoteWord5', 'QuoteWord6', 'QuoteWord7'],
+	aWords: ['aWord1'],
+	select: 'SelectJob',
+	pane: 'SelectPane',
+	paneToggle: 'PaneToggle',
+	quote: 'Quote'
+});
+
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=G-VWF412VP9D"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+</body>
+
+</html>
+
+
+
+

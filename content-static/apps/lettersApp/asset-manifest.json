@@ -1,0 +1,25 @@
+{
+  "files": {
+    "main.css": "/apps/lettersApp/static/css/main.34a280c8.chunk.css",
+    "main.js": "/apps/lettersApp/static/js/main.937b7f4a.chunk.js",
+    "main.js.map": "/apps/lettersApp/static/js/main.937b7f4a.chunk.js.map",
+    "runtime-main.js": "/apps/lettersApp/static/js/runtime-main.680bb3b6.js",
+    "runtime-main.js.map": "/apps/lettersApp/static/js/runtime-main.680bb3b6.js.map",
+    "static/css/2.764ccc25.chunk.css": "/apps/lettersApp/static/css/2.764ccc25.chunk.css",
+    "static/js/2.fd1cf761.chunk.js": "/apps/lettersApp/static/js/2.fd1cf761.chunk.js",
+    "static/js/2.fd1cf761.chunk.js.map": "/apps/lettersApp/static/js/2.fd1cf761.chunk.js.map",
+    "index.html": "/apps/lettersApp/index.html",
+    "precache-manifest.1a7ce1d2b56af38d8746c46554080676.js": "/apps/lettersApp/precache-manifest.1a7ce1d2b56af38d8746c46554080676.js",
+    "service-worker.js": "/apps/lettersApp/service-worker.js",
+    "static/css/2.764ccc25.chunk.css.map": "/apps/lettersApp/static/css/2.764ccc25.chunk.css.map",
+    "static/css/main.34a280c8.chunk.css.map": "/apps/lettersApp/static/css/main.34a280c8.chunk.css.map",
+    "static/js/2.fd1cf761.chunk.js.LICENSE.txt": "/apps/lettersApp/static/js/2.fd1cf761.chunk.js.LICENSE.txt"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.680bb3b6.js",
+    "static/css/2.764ccc25.chunk.css",
+    "static/js/2.fd1cf761.chunk.js",
+    "static/css/main.34a280c8.chunk.css",
+    "static/js/main.937b7f4a.chunk.js"
+  ]
+}

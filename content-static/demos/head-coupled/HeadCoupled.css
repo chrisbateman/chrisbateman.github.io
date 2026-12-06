@@ -1,0 +1,153 @@
+html, body {
+	margin: 0;
+	height: 100%;
+	font: 100% sans-serif;
+}
+.container {
+	-webkit-perspective: 900px;
+			perspective: 900px;
+	-webkit-transform-style: preserve-3d;
+			transform-style: preserve-3d;
+	width: 100%;
+	height: 100%;
+}
+@media screen and (min-width: 800px) {
+	.container {
+		-webkit-perspective: 1400px;
+				perspective: 1400px;
+	}
+}
+
+.room {
+	height: 100%;
+	transform-style: preserve-3d; /*Firefox*/
+}
+.room > div {
+	width: 100%;
+	height: 100%;
+	position: absolute;
+	background-color: #B8B8B8;
+	box-shadow: inset 0 0 150px rgba(0,0,0,0.15);
+}
+.room .top {
+	height: 600px;
+	-webkit-transform: rotateX(-90deg);
+			transform: rotateX(-90deg);
+	-webkit-transform-origin: 0 0;
+			transform-origin: 0 0;
+	background-color: #AFAFAF;
+}
+.room .bottom {
+	height: 600px;
+	-webkit-transform: rotateX(90deg);
+			transform: rotateX(90deg);
+	-webkit-transform-origin: 0 100%;
+			transform-origin: 0 100%;
+	background-color: #D6D6D6;
+	bottom: 0;
+}
+.room .left {
+	-webkit-transform: rotateY(90deg);
+			transform: rotateY(90deg);
+	-webkit-transform-origin: 0 0;
+			transform-origin: 0 0;
+	width: 600px;
+}
+.room .right {
+	-webkit-transform: rotateY(-90deg);
+			transform: rotateY(-90deg);
+	-webkit-transform-origin: 100% 0;
+			transform-origin: 100% 0;
+	width: 600px;
+	right: 0;
+}
+.room .back {
+	-webkit-transform: translateZ(-595px);
+			transform: translateZ(-595px);
+	background-color: #C7C7C7;
+}
+.stripes {
+	background-image: -webkit-linear-gradient(0deg, #BBB 50%, transparent 50%);
+	background-image:         linear-gradient(0deg, #BBB 50%, transparent 50%);
+	background-size: 170px 170px;
+	background-position: center top;
+}
+
+.box {
+	width: 200px;
+	height: 200px;
+	position: absolute;
+	left: 50%;
+	top: 50%;
+	margin: -100px auto auto -100px;
+	background-color: #7CA2B6;
+	-webkit-transform-style: preserve-3d;
+			transform-style: preserve-3d;
+	-webkit-transform: rotateX(-45deg) rotateY(-45deg) translate(-100px, 100px);
+			transform: rotateX(-45deg) rotateY(-45deg) translate(-100px, 100px);
+}
+.box > div {
+	width: inherit;
+	height: inherit;
+	position: absolute;
+	background-color: #7CA2B6;
+}
+.box .top {
+	-webkit-transform: rotateX(-90deg);
+			transform: rotateX(-90deg);
+	-webkit-transform-origin: 0 0;
+			transform-origin: 0 0;
+	background-color: #9cb8c7;
+}
+.box .bottom {
+	-webkit-transform: rotateX(90deg);
+			transform: rotateX(90deg);
+	-webkit-transform-origin: 0 100%;
+			transform-origin: 0 100%;
+	background-color: #6A91A5;
+}
+.box .left {
+	-webkit-transform: rotateY(90deg);
+			transform: rotateY(90deg);
+	-webkit-transform-origin: 0 0;
+			transform-origin: 0 0;
+}
+.box .right {
+	-webkit-transform: rotateY(-90deg);
+			transform: rotateY(-90deg);
+	-webkit-transform-origin: 100% 0;
+			transform-origin: 100% 0;
+	background-color: #86ABBE;
+}
+
+.cam-thumb {
+	position: absolute;
+	left: 0;
+	top: 0;
+}
+
+.message {
+	position: absolute;
+	left: 5px;
+	top: 5px;
+	margin: 0;
+}
+.blog-link {
+	position: absolute;
+	left: 10px;
+	bottom: 10px;
+	font: 18px sans-serif;
+	color: #004C74;
+	text-decoration: none;
+}
+.blog-link:hover {
+	text-decoration: underline;
+}
+.ce-badge {
+    position: absolute;
+    right: 5px;
+    bottom: 5px;
+}
+img {
+    vertical-align: middle;
+}

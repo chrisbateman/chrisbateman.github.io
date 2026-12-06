@@ -1,0 +1,46 @@
+<!doctype html>
+<html manifest="manifest.appcache">
+<head>
+	<meta charset="utf-8" />
+	<title>Bright Lights</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimal-ui" />
+	<meta name="apple-mobile-web-app-capable" content="yes" />
+	<meta name="apple-mobile-web-app-status-bar-style" content="black" />
+	<link rel="icon" sizes="152x152" href="img/app-icon-152.png" />
+	<link rel="apple-touch-icon" href="img/app-icon-152.png" />
+	<link rel="stylesheet" href="styles.min.css">
+</head>
+<body>
+	<canvas id="Canvas" class="canvas"></canvas>
+	
+	<div id="menuObscure"></div>
+	<ul id="menu"></ul>
+	<button id="MenuButton" class="button-menu" onclick="javascript:BrightLights.showMenu();"></button>
+	<button id="ClearButton" class="button-clear hidden" onclick="javascript:BrightLights.clearDraw();"></button>
+	
+	<div style="display:none;">
+		<img id="pImage1" src="img/brightlights.png" />
+		<img id="pImage2s" src="img/trails_20.png" />
+		<img id="pImage3" src="img/create.png" />
+		<img id="pImage3s" src="img/create_small.png" />
+	</div>
+	
+	<script src="app.min.js"></script>
+	<script>
+	BrightLights.initMenu({
+        0: "Bright Lights",
+        1: "Generate",
+        2: "Trails",
+        3: "Swarm",
+        4: "Fire",
+        5: "Draw"
+	});
+	</script>
+    <script async src="https://www.googletagmanager.com/gtm.js?id=G-VWF412VP9D"></script>
+	<script>
+	window.dataLayer = window.dataLayer || [];
+	function gtag(){dataLayer.push(arguments);}
+	gtag('js', new Date());
+	</script>
+</body>
+</html>

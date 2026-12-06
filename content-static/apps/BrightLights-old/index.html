@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+<head>
+	<meta charset="utf-8" />
+	<title>Bright Lights</title>
+	<meta name="description" content="A captivating visual toy that allows you to manipulate hundreds of colorful particles." />
+	<meta name="viewport" content="initial-scale=1.0, maximum-scale=1.0">
+	<meta name="apple-itunes-app" content="app-id=553406055">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" >
+	<style>
+	@font-face{font-family:'LeagueGothic';src:url('fonts/League_Gothic-webfont.woff') format('woff'), url('fonts/League_Gothic-webfont.ttf') format('truetype'), url('fonts/League_Gothic-webfont.svg#LeagueGothicRegular') format('svg');font-weight:bold;font-style:normal}@font-face{font-family:'LeagueGothicRegular';src:url('fonts/League_Gothic-webfont.eot');src:url('fonts/League_Gothic-webfont.eot?#iefix') format('embedded-opentype'), url('fonts/League_Gothic-webfont.woff') format('woff'), url('fonts/League_Gothic-webfont.ttf') format('truetype'), url('fonts/League_Gothic-webfont.svg#LeagueGothicRegular') format('svg');font-weight:bold;font-style:normal}html{min-height:100%}html,body{margin:0;background-color:#000;font-family:'LeagueGothic','Arial Narrow',sans-serif;font-weight:bold;text-align:center;color:#FFF}.canvas{display:block;position:absolute;left:0;top:0;width:100%;height:100%}.content{position:relative;padding:0 4%}h1{width:100%;padding:150px 0 40px;margin:0;font-size:120px;line-height:1em;text-transform:uppercase;text-shadow:0 0 15px rgba(255,255,255,0.9)}img{border:none}.info{font-size:40px;margin:120px 0 40px;text-shadow:1px 1px 3px #000}@media (max-height:520px){h1{padding-top:50px}}
+	</style>
+</head>
+<body>
+	<canvas id="Canvas" class="canvas"></canvas>
+	<div class="content">
+		<h1>Bright Lights</h1>
+		<a href="http://itunes.apple.com/us/app/id553406055?mt=8"><img src="img/download_app.png" alt="Download on the App Store" width="170" height="50" /></a>
+		<p class="info" style="unicode-bidi:bidi-override;direction:rtl;">moc.nametabc@sppa</p>
+	</div>
+	
+	<script>
+	(function(){var a=document.getElementById("Canvas");if(a.getContext&&a.getContext("2d")){var e=a.getContext("2d"),b,c,f=new Image,d=function(){a.height=0;a.style.height=0;b=document.body.offsetWidth;c=document.body.parentNode.scrollHeight;a.width=b;a.height=c;a.style.width=b+"px";a.style.height=c+"px";e.globalCompositeOperation="lighter";e.translate(-30,-30);for(var d=Math.round(b*c/3500);d--;)e.drawImage(f,~~(0.5+Math.random()*b),~~(0.5+Math.random()*c))};f.src="img/light.png";f.onload=d;window.addEventListener("resize",d,!1);window.addEventListener("orientationchange",d,!1)}})();
+	</script>
+	<script type="text/javascript">
+	var woo_settings = {idle_timeout:'300000', domain:'cbateman.com'};
+	(function(){
+	var wsc = document.createElement('script');
+	wsc.src = document.location.protocol+'//static.woopra.com/js/woopra.js';
+	wsc.type = 'text/javascript';
+	wsc.async = true;
+	var ssc = document.getElementsByTagName('script')[0];
+	ssc.parentNode.insertBefore(wsc, ssc);
+	})();
+	</script>
+</body>
+</html>
